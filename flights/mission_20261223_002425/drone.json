@@ -1,0 +1,37 @@
+{
+ "full_roll": 48.0,
+ "full_pitch": 57.0,
+ "expo_roll": 0.65,
+ "expo_pitch": 0.72,
+ "tilt_speed": 11.2,
+ "tilt_damping": 0.8,
+ "delay": 0.18,
+ "push_throttle": [
+  -1.0,
+  -0.8,
+  -0.6,
+  -0.4,
+  -0.2,
+  0.0,
+  0.2,
+  0.4
+ ],
+ "push": [
+  3.1,
+  3.4,
+  5.4,
+  9.1,
+  13.2,
+  18.5,
+  23.7,
+  27.6
+ ],
+ "drag_along": 1.27,
+ "drag_across": 0.62,
+ "yaw": [
+  184,
+  220,
+  86
+ ],
+ "note": "measured from the race of 23 Dec 2026 00:24 and the five AI flights at 02:25. push in m/s2 for a throttle stick of -1..1; drag per second, along the propeller axis and across it; yaw deg/s = a s + b s^3 + c s^5, plus tan(pitch) x roll rate"
+}

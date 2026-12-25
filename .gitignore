@@ -1,0 +1,38 @@
+# Python
+env/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# made on this Mac, new in every session
+hook.log
+link.bin
+last_run.txt
+see.jpg
+settings.json
+save_problem.txt
+next.txt
+stick_hook.dylib
+_tmp_claude/
+_to_delete/
+
+# recordings are huge and show the game's pictures, so they stay on the Mac.
+# Only the two small files that every flight needs are shared.
+flights/*
+!flights/mission_20261223_002425/
+flights/mission_20261223_002425/*
+!flights/mission_20261223_002425/drone.json
+!flights/mission_20261223_002425/track.json
+
+# training pictures come from the game, too
+school/pictures/
+school/old/
+school/new.onnx
+
+# a network that is still in training
+maps/*.part.npz
+
+# the big teacher network is downloaded by itself when it is needed
+depth_model.onnx

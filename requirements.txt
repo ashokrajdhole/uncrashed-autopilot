@@ -1,0 +1,7 @@
+numpy
+opencv-python-headless
+onnxruntime
+pyobjc-framework-Cocoa
+pyobjc-framework-Quartz
+pyobjc-framework-CoreMedia
+pyobjc-framework-ScreenCaptureKit

@@ -1,0 +1,4 @@
+# only for training: "learn" needs torch and onnx, "train" needs jax
+torch
+onnx
+jax
